@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AutoRFP.ai is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://autorfp.ai
+AutoRFP.ai provides an AI‑powered platform that automates the creation of responses to public tenders, security questionnaires, and due‑diligence questionnaires (DDQs). Teams across sales, bid‑management, compliance, and investor relations can feed approved content into the system, which then generates draft answers, cites sources, and routes unresolved items to human reviewers. The service integrates with major AI assistants such as Claude, ChatGPT, and Copilot via an MCP server, and offers a web portal with features like opportunity search, go/no‑go qualification, response generation, content management, collaboration, project tracking, and reporting. AutoRFP.ai serves SaaS, fintech, financial services, asset management, and other industries, promising higher win rates and significant time savings.
+
+**Areas:** Company · AI · RFP · Automation · SaaS · Fintech
+
+## AutoRFP.ai on APIs.io
+
+Everything profiled for AutoRFP.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/autorfp-ai/](https://apis.io/providers/autorfp-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [AutoRFP.ai Discovery API](https://apis.io/apis/autorfp-ai/autorfp-ai-discovery-api/) — Public machine-readable resources for agents and API clients.
+- [AutoRFP.ai MCP API](https://apis.io/apis/autorfp-ai/autorfp-ai-mcp-api/) — The authenticated AutoRFP.ai Model Context Protocol endpoint.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AutoRFP.ai Agentic Access](https://apis.io/agentic-access/autorfp-ai/autorfp-ai-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [AgentResources](https://apis.io/schemas/autorfp-ai/autorfp-ai-agent-resources/)
+- [JsonRpcRequest](https://apis.io/schemas/autorfp-ai/autorfp-ai-json-rpc-request/)
+- [JsonRpcResponse](https://apis.io/schemas/autorfp-ai/autorfp-ai-json-rpc-response/)
+- [McpDiscovery](https://apis.io/schemas/autorfp-ai/autorfp-ai-mcp-discovery/)
+- [SiteIdentity](https://apis.io/schemas/autorfp-ai/autorfp-ai-site-identity/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Autorfp Ai Context](https://apis.io/jsonld/autorfp-ai/autorfp-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AutoRFP.ai API Rules](https://apis.io/rules/autorfp-ai/autorfp-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AutoRFP.ai Authentication](https://apis.io/security/autorfp-ai/autorfp-ai-authentication/)
+- [AutoRFP.ai Domain Security](https://apis.io/security/autorfp-ai/autorfp-ai-domain-security/)
+- [AutoRFP.ai Trust Center](https://apis.io/security/autorfp-ai/autorfp-ai-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [AutoRFP.ai Scopes](https://apis.io/scopes/autorfp-ai/autorfp-ai-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AutoRFP.ai Plans Pricing](https://apis.io/plans/autorfp-ai/autorfp-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://autorfp.ai)
+- [Documentation](https://autorfp.ai/developers)
+- [Getting started](https://autorfp.ai/skills/customer-brief-setup)
+- [Pricing](https://autorfp.ai/pricing)
+- [Blog](https://autorfp.ai/blog)
+- [Security](https://autorfp.ai/legal/security)
+- [Compliance](https://autorfp.ai/trust)
+- [Privacy policy](https://autorfp.ai/legal/privacy)
+- [GitHub](https://github.com/AutoRFP)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 65.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 52.8 |
+
+**Agent readiness 53.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/autorfp-ai/](https://apis.io/providers/autorfp-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AutoRFP.ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/autorfp-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
